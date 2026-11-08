@@ -25,23 +25,36 @@ Touchez une vignette du carrousel pour ouvrir ses détails ; les flèches avance
 Une version en cartes natives (markdown) est disponible dans [`docs/lovelace-card.yaml`](https://github.com/XAV59213/starship_tracker/blob/main/docs/lovelace-card.yaml).
 
 
-## Vignettes YouTube — 1.16.0
+## Carrousels — 1.17.0 à 1.23.0
 
-Les dernières vidéos des chaînes configurées sont ajoutées en tête du carrousel : miniature, titre original, date et badge **FR** / **EN**. Cliquez pour ouvrir la vidéo dans YouTube (pas de panneau Détails).
+La carte affiche **4 carrousels séparés**, dans cet ordre / *4 separate carousels*:
+
+1. **SpaceX** : toutes les missions Starship, sans limite, avec le bouton **Détails** juste dessous.
+2. **UFOTINIK (FR)** : vidéos Starship de la chaîne.
+3. **StarBase FR (FR)** : vidéos du projet (si activé dans les options).
+4. **NASASpaceflight (EN)** : toujours affiché, quelle que soit la langue (lives Starship).
+
+Touchez une vignette YouTube pour ouvrir la vidéo. Badges **À venir** (avec date/heure, « ≈ » si estimée), **En direct** et **Terminé** sur les lives.
 
 ```yaml
 type: custom:starship-tracker-card
-show_youtube: true
 show_carousel: true
-youtube_carousel_lang: auto
-carousel_count: 25
+show_carousel_spacex: true
+show_carousel_youtube_fr: true
+show_carousel_youtube_fr_starbase: true
+show_carousel_youtube_en: true
+youtube_count_youtube_fr: 0            # 0 = toutes (max 50)
+youtube_count_youtube_fr_starbase: 0
+youtube_count_youtube_en: 0
+youtube_live_badges_en: true           # badges live NASASpaceflight
+youtube_carousel_lang: both            # auto | fr | en | both
 ```
 
-`youtube_carousel_lang` : `auto` (défaut : FR si interface HA française, EN sinon), `fr`, `en`, `both`. `lang: fr` dans la carte force une interface française. Le compteur et la limite `carousel_count` incluent les vignettes YouTube. `show_youtube: false` masque liens et vignettes ; `show_carousel: false` masque le carrousel seulement. Le bloc de liens liste toujours les deux chaînes configurées.
+| Option | Défaut | Rôle |
+|---|---|---|
+| `show_carousel_<chaîne>` | `true` | Afficher / masquer un carrousel |
+| `youtube_count_<chaîne>` | `0` | Nombre de vidéos (0 = toutes, jusqu'à 50) |
+| `youtube_live_badges_en` | `true` | Badges live sur NASASpaceflight |
+| `youtube_carousel_lang` | `both` | Filtre langue des carrousels FR (NASASpaceflight toujours visible) |
 
-*EN: latest-video thumbnail tiles, language-aware auto mode or fr/en/both override; click opens YouTube. The counter and tile limit include videos.*
-
-
-### StarBase FR en option
-
-Activez `youtube_starbase_fr` dans les options de l'intégration pour ajouter le suivi du projet (`youtube_channel_fr2`, suggestion `@StarBaseFR`). Une vignette **FR** supplémentaire apparaît en mode `auto` français / `fr` / `both`, avec un lien **FR · StarBase FR** dans le bloc YouTube. `both` peut donc afficher trois sources. Pour un capteur renommé, utilisez `youtube_fr_starbase: sensor.mon_capteur`. Le filtre Starship est désactivé par défaut pour cette chaîne seulement.
+*EN: SpaceX carousel (all missions) with Details below, then UFOTINIK, StarBase FR and NASASpaceflight carousels. Per-channel video count (0 = all, up to 50), per-carousel toggles, live badges ("≈" marks estimated times). NASASpaceflight is always shown.*

@@ -19,4 +19,4 @@ Source principale : [spacex.com/launches](https://www.spacex.com/launches) et [s
 - [[FAQ]]
 - [[Galerie]]
 
-Dépôt : https://github.com/XAV59213/starship_tracker · Qualité : **Silver**
+Dépôt : https://github.com/XAV59213/starship_tracker · Version : **1.23.0** · Qualité / Quality scale : **🥇 Gold**

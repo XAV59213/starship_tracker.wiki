@@ -60,3 +60,22 @@ max: 20
 ### StarBase FR (option)
 
 Après activation de `youtube_starbase_fr`, ses nouvelles vidéos émettent aussi `starship_tracker_youtube_video` avec `language: fr`. L'exemple FR couvre donc UFOTINIK **et** StarBase FR. Pour une automatisation réservée à StarBase FR, ajoutez `channel: UC…` dans `event_data` avec l'ID indiqué dans les attributs du capteur `sensor.starship_tracker_youtube_fr_starbase` (ne mettez pas @StarBaseFR à la place de l'ID). Le filtre de titre est désactivé par défaut pour cette seule source. Aucune notification initiale ni doublon après redémarrage.
+
+
+## Live YouTube à venir / en cours — 1.21.0
+
+Événement `starship_tracker_youtube_live` : `status` (`upcoming` / `live`), `scheduled`, `title`, `url`, `channel`, `language`. Émis une seule fois par vidéo et par état, sans répétition au redémarrage. Seuls les lives dont le titre contient le mot-clé (starship) sont pris en compte.
+
+```yaml
+alias: "Starship - live YouTube"
+triggers:
+  - trigger: event
+    event_type: starship_tracker_youtube_live
+actions:
+  - action: notify.mobile_app_mon_telephone
+    data:
+      title: "🔴 Starship {{ trigger.event.data.status }}"
+      message: "{{ trigger.event.data.title }} {{ trigger.event.data.url }}"
+```
+
+*EN: `starship_tracker_youtube_live` fires once per video and state (upcoming, live) for Starship lives.*
