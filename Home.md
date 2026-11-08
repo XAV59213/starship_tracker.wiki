@@ -5,6 +5,10 @@ Intégration Home Assistant (HACS) qui suit **Starship de SpaceX** : prochaine m
 
 Source principale : [spacex.com/launches](https://www.spacex.com/launches) et [spacex.com/vehicles/starship](https://www.spacex.com/vehicles/starship).
 
+## Captures
+
+<img src="https://raw.githubusercontent.com/XAV59213/starship_tracker/main/docs/images/screenshot-1.jpg" width="200"> <img src="https://raw.githubusercontent.com/XAV59213/starship_tracker/main/docs/images/screenshot-2.jpg" width="200"> <img src="https://raw.githubusercontent.com/XAV59213/starship_tracker/main/docs/images/screenshot-3.jpg" width="200"> <img src="https://raw.githubusercontent.com/XAV59213/starship_tracker/main/docs/images/screenshot-4.jpg" width="200">
+
 ## Sommaire
 - [[Installation]]
 - [[Configuration]]
