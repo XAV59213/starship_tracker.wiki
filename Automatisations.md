@@ -24,3 +24,34 @@ action:
     data:
       message: "Lancement Starship dans environ 1 heure."
 ```
+
+
+## Nouvelle vidéo YouTube par langue — 1.16.0
+
+L'événement `starship_tracker_youtube_video` contient `language` (`fr` / `en`), `title`, `url`, `channel` (ID UC) et `published` (ISO 8601 avec fuseau). Il est émis uniquement pour une vidéo encore inconnue, pas lors de la première lecture ; les identifiants vus sont conservés au redémarrage.
+
+À copier dans l'éditeur YAML d'une automatisation. Remplacez le service de notification ; pour les anglophones, utilisez `language: en` et adaptez le titre. Aucune notification n'est envoyée sans cette automatisation.
+
+```yaml
+# Configuration > Automatisations > Créer > Modifier en YAML.
+# FR: remplacer le service notify par celui du téléphone. EN: replace notify service.
+# Pour l'anglais / For English: change language: fr to language: en.
+alias: "Starship - vidéo YouTube FR"
+triggers:
+  - trigger: event
+    event_type: starship_tracker_youtube_video
+    event_data:
+      language: fr
+actions:
+  - action: notify.mobile_app_mon_telephone
+    data:
+      title: "📺 Starship — YouTube FR"
+      message: "{{ trigger.event.data.title }}"
+      data:
+        url: "{{ trigger.event.data.url }}"
+        clickAction: "{{ trigger.event.data.url }}"
+mode: queued
+max: 20
+```
+
+*EN: replace the notification service and choose language: en for English or fr for French. RSS polls every 10 minutes; no initial/history notification. Channel/filter changes establish a new silent baseline.*

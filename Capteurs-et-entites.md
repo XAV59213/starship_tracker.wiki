@@ -14,3 +14,17 @@
 
 Un bouton permet de forcer le rafraîchissement. Les diagnostics sont téléchargeables depuis la page de l'intégration.  
 *Les entity_id peuvent différer si votre Home Assistant est en français.*
+
+
+## YouTube — 1.16.0
+
+| Entité | Description |
+|---|---|
+| `sensor.starship_tracker_youtube_fr` | Dernière vidéo correspondant au filtre sur la chaîne française configurée |
+| `sensor.starship_tracker_youtube_en` | Même chose pour la chaîne anglaise/américaine |
+
+Ces entités existent seulement si la chaîne correspondante est configurée. État : titre (255 caractères max). Attributs : `title` (complet), `url`, `published`, `thumbnail`, `channel` (ID UC), `video_id`. Aucun résultat : état inconnu. Échec du flux : indisponible, sans bloquer l'autre langue ni les capteurs SpaceX. RSS public, toutes les 10 minutes ; dernière vidéo conservée si elle sort du flux.
+
+La carte les détecte automatiquement. En cas de renommage, utilisez `youtube_fr` / `youtube_en` dans la configuration de la carte ; `show_youtube: false` masque le bloc et les vignettes du carrousel. `youtube_carousel_lang: auto` choisit la chaîne FR si HA est en français, EN sinon ; `fr`, `en` et `both` forcent le choix. Les vignettes montrent la dernière vidéo de chaque langue choisie et ouvrent directement YouTube. Les titres ne sont pas traduits et le statut direct n'est pas garanti par RSS.
+
+*EN: optional latest-video sensors, title state and URL/published/thumbnail/channel/video_id attributes; 10-minute keyless polling, independent availability.*

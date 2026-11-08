@@ -23,3 +23,20 @@ L'éditeur visuel permet de régler toutes les options.
 Touchez une vignette du carrousel pour ouvrir ses détails ; les flèches avancent d'une vignette et un compteur indique la position.
 
 Une version en cartes natives (markdown) est disponible dans [`docs/lovelace-card.yaml`](https://github.com/XAV59213/starship_tracker/blob/main/docs/lovelace-card.yaml).
+
+
+## Vignettes YouTube — 1.16.0
+
+Les dernières vidéos des chaînes configurées sont ajoutées en tête du carrousel : miniature, titre original, date et badge **FR** / **EN**. Cliquez pour ouvrir la vidéo dans YouTube (pas de panneau Détails).
+
+```yaml
+type: custom:starship-tracker-card
+show_youtube: true
+show_carousel: true
+youtube_carousel_lang: auto
+carousel_count: 25
+```
+
+`youtube_carousel_lang` : `auto` (défaut : FR si interface HA française, EN sinon), `fr`, `en`, `both`. `lang: fr` dans la carte force une interface française. Le compteur et la limite `carousel_count` incluent les vignettes YouTube. `show_youtube: false` masque liens et vignettes ; `show_carousel: false` masque le carrousel seulement. Le bloc de liens liste toujours les deux chaînes configurées.
+
+*EN: latest-video thumbnail tiles, language-aware auto mode or fr/en/both override; click opens YouTube. The counter and tile limit include videos.*
