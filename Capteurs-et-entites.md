@@ -1,3 +1,5 @@
+🇬🇧 [[English|Sensors-and-entities-EN]]
+
 # Capteurs et entités
 
 | Entité | Description |

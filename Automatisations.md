@@ -1,3 +1,5 @@
+🇬🇧 [[English|Automations-EN]]
+
 # Automatisations
 
 Événements émis : `starship_tracker_live_started`, `starship_tracker_live_ended`, `starship_tracker_launch_soon` (T-1h).

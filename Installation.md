@@ -1,3 +1,5 @@
+🇬🇧 [[English|Installation-EN]]
+
 # Installation
 
 ## Via HACS (recommandé)

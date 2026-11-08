@@ -1,3 +1,5 @@
+🇬🇧 [[English|Home-EN]]
+
 # 🚀 Starship Tracker
 
 Intégration Home Assistant (HACS) qui suit **Starship de SpaceX** : prochaine mission, compte à rebours, statut live, carrousel de toutes les missions, compteurs SpaceX et actualités.  

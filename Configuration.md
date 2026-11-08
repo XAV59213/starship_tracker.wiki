@@ -1,3 +1,5 @@
+🇬🇧 [[English|Configuration-EN]]
+
 # Configuration
 
 Tout se fait dans l'interface : **Paramètres → Appareils et services → Starship Tracker → Configurer**.

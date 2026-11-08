@@ -1,3 +1,5 @@
+🇬🇧 [[English|Troubleshooting-EN]]
+
 # Dépannage
 
 **Mise à jour HACS bloquée à 50 % / « The update could not be started: [object Object] »**  

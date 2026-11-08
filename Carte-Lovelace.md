@@ -1,3 +1,5 @@
+🇬🇧 [[English|Card-Lovelace-EN]]
+
 # Carte Lovelace
 
 ```yaml

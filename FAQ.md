@@ -1,3 +1,5 @@
+🇬🇧 [[English|FAQ-EN]]
+
 # FAQ
 
 **Faut-il une clé API ?** Non, seulement pour les actualités (NewsAPI, facultatif).
