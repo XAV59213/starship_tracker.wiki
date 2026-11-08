@@ -28,3 +28,8 @@ Ces entités existent seulement si la chaîne correspondante est configurée. É
 La carte les détecte automatiquement. En cas de renommage, utilisez `youtube_fr` / `youtube_en` dans la configuration de la carte ; `show_youtube: false` masque le bloc et les vignettes du carrousel. `youtube_carousel_lang: auto` choisit la chaîne FR si HA est en français, EN sinon ; `fr`, `en` et `both` forcent le choix. Les vignettes montrent la dernière vidéo de chaque langue choisie et ouvrent directement YouTube. Les titres ne sont pas traduits et le statut direct n'est pas garanti par RSS.
 
 *EN: optional latest-video sensors, title state and URL/published/thumbnail/channel/video_id attributes; 10-minute keyless polling, independent availability.*
+
+
+### Deuxième chaîne française : StarBase FR
+
+`sensor.starship_tracker_youtube_fr_starbase` apparaît uniquement si l'option `youtube_starbase_fr` est activée et `youtube_channel_fr2` renseigné (suggestion `@StarBaseFR`). Même état/attributs que les autres capteurs YouTube. Source classée FR ; aucune substitution du capteur principal. `youtube_starbase_filter` est désactivé par défaut pour inclure le suivi de projet sans mot Starship dans le titre. Les indisponibilités et l'historique sont indépendants.

@@ -32,3 +32,14 @@ RSS public toutes les 10 minutes ; uniquement les vidéos récentes présentes d
 La carte affiche les liens et les vignettes avec `show_youtube: true` (par défaut). La dernière vidéo de la langue choisie est en tête du carrousel : miniature, titre original, date et badge FR/EN. `youtube_carousel_lang: auto` suit la langue de HA (FR si interface française, EN sinon), ou choisissez `fr`, `en`, `both`. Un clic ouvre la vidéo YouTube, jamais le panneau Détails. Le compteur et `carousel_count` incluent les vidéos ; `show_youtube: false` les masque. Un échec YouTube ne bloque ni SpaceX ni l'autre chaîne.
 
 *EN: optional FR/EN channel URL, @handle or UC… ID; title keyword defaults to starship, empty for all uploads. Keyless public RSS every 10 minutes; persistent deduplication, silent initial baseline. FR/EN are user-selected labels, not language detection.*
+
+
+### Suivi StarBase FR facultatif
+
+`youtube_starbase_fr` : activer le suivi du projet Starship / Starbase (**désactivé par défaut**). Le champ `youtube_channel_fr2` propose `@StarBaseFR` et accepte une autre URL, @pseudo ou ID UC. Résolution uniquement à l'activation ; aucune requête RSS si désactivé. Désactiver conserve l'ID enregistré ; vider le champ désactive aussi son flux.
+
+`youtube_starbase_filter` : **désactivé par défaut**, toutes les publications RSS sont incluses, même sans Starship dans le titre. Activez pour appliquer le filtre commun `youtube_keyword`. Le filtre principal reste appliqué à UFOTINIK et NASASpaceflight.
+
+Capteur distinct `sensor.starship_tracker_youtube_fr_starbase`, classé **FR** dans les événements et le carrousel. Cette source ne remplace pas UFOTINIK. Le carrousel français montre les deux dernières vidéos FR ; `both` inclut aussi EN. Historique persistant indépendant, sans alerte initiale.
+
+*EN: optional second French source @StarBaseFR; enable youtube_starbase_fr, off by default. Separate FR sensor and events, keyword bypassed unless youtube_starbase_filter is enabled.*

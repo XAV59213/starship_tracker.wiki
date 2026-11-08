@@ -55,3 +55,8 @@ max: 20
 ```
 
 *EN: replace the notification service and choose language: en for English or fr for French. RSS polls every 10 minutes; no initial/history notification. Channel/filter changes establish a new silent baseline.*
+
+
+### StarBase FR (option)
+
+Après activation de `youtube_starbase_fr`, ses nouvelles vidéos émettent aussi `starship_tracker_youtube_video` avec `language: fr`. L'exemple FR couvre donc UFOTINIK **et** StarBase FR. Pour une automatisation réservée à StarBase FR, ajoutez `channel: UC…` dans `event_data` avec l'ID indiqué dans les attributs du capteur `sensor.starship_tracker_youtube_fr_starbase` (ne mettez pas @StarBaseFR à la place de l'ID). Le filtre de titre est désactivé par défaut pour cette seule source. Aucune notification initiale ni doublon après redémarrage.

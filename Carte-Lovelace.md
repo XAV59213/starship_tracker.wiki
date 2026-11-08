@@ -40,3 +40,8 @@ carousel_count: 25
 `youtube_carousel_lang` : `auto` (défaut : FR si interface HA française, EN sinon), `fr`, `en`, `both`. `lang: fr` dans la carte force une interface française. Le compteur et la limite `carousel_count` incluent les vignettes YouTube. `show_youtube: false` masque liens et vignettes ; `show_carousel: false` masque le carrousel seulement. Le bloc de liens liste toujours les deux chaînes configurées.
 
 *EN: latest-video thumbnail tiles, language-aware auto mode or fr/en/both override; click opens YouTube. The counter and tile limit include videos.*
+
+
+### StarBase FR en option
+
+Activez `youtube_starbase_fr` dans les options de l'intégration pour ajouter le suivi du projet (`youtube_channel_fr2`, suggestion `@StarBaseFR`). Une vignette **FR** supplémentaire apparaît en mode `auto` français / `fr` / `both`, avec un lien **FR · StarBase FR** dans le bloc YouTube. `both` peut donc afficher trois sources. Pour un capteur renommé, utilisez `youtube_fr_starbase: sensor.mon_capteur`. Le filtre Starship est désactivé par défaut pour cette chaîne seulement.
