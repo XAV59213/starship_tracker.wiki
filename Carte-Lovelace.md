@@ -16,7 +16,8 @@ L'éditeur visuel permet de régler toutes les options.
 | `show_details_button` | `true` | Bouton **Détails** : photo, description, vidéo, plan de vol, compte à rebours et chronologie |
 | `show_videos` | `true` | Liens vidéo (spacex.com, X @SpaceX) |
 | `show_stats` | `true` | Compteurs missions / atterrissages / réutilisations |
-| `show_missions` | `true` | Listes prochaines missions / derniers vols |
+| `show_missions` / `missions_count` | `true` / `3` | Listes prochaines missions / derniers vols |
+| `show_countdown` / `show_live` | `true` | Compte à rebours et statut live |
 | `show_news` / `news_count` | `true` / `5` | Actualités |
 
 Touchez une vignette du carrousel pour ouvrir ses détails ; les flèches avancent d'une vignette et un compteur indique la position.
