@@ -7,3 +7,4 @@
 - [[Automatisations]]
 - [[Dépannage|Depannage]]
 - [[FAQ]]
+- [[Galerie]]
