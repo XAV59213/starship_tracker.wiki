@@ -3,6 +3,14 @@
 # Installation
 
 ## Via HACS (recommended)
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=XAV59213&repository=starship_tracker&category=integration)
+
+1. HACS → search for **Starship Tracker** → **Download**.
+2. Restart Home Assistant.
+3. **Settings → Devices & services → Add integration → Starship Tracker**.
+
+## Custom repository (fallback)
 1. HACS → ⋮ menu → **Custom repositories** → add `https://github.com/XAV59213/starship_tracker` (category *Integration*).
 2. Search for **Starship Tracker** → **Download**.
 3. Restart Home Assistant.
